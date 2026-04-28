@@ -24,4 +24,4 @@ def main():
         print("Ergebnis:", ergebnis)
 
 
-main("5, 10, +")
+main()
